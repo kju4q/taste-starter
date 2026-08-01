@@ -6,9 +6,11 @@ Every mistake your AI makes gets one sentence. After thirty days, read it back, 
 
 Date, what it got wrong (one sentence), which tool or model.
 
-- 2026-07-20, claude assumed I wanted TypeScript when the project is plain JS, claude code
-- 2026-07-23, added a summary paragraph at the end of a doc I asked to be one screen long, chatgpt
-- 2026-07-29, rewrote three files when I asked it to change one function, claude code
+- 2026-07-02, claude wrote the caption as a repeat of the video script instead of a different angle, claude.ai
+- 2026-07-06, claude opened with "Here's the X you requested" again, banned phrasing, claude.ai
+- 2026-07-09, claude used em dashes in a public doc while my rules ban them, claude code
+- 2026-07-14, claude described a tool feature in ad language instead of showing what i'd use it for, claude.ai
+- 2026-07-18, claude wrote chopped sentences with dots everywhere when i asked for storytelling flow, claude.ai
 
 That's the whole format. One line, no analysis. Analysis happens once a month, not in the moment.
 

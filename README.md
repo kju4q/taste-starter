@@ -48,6 +48,12 @@ The file is only as good as you keep it. Every time you correct the AI, ask one 
 
 One-time notes stay in the chat. Forever rules go in the file the same day, while you still remember why.
 
+## The wrong log
+
+Forever rules are easier to spot when you have a record. `WRONG-LOG-template.md` is that record: one line per mistake, date, what went wrong, which tool. You write it in ten seconds and never think about it again until the monthly read.
+
+The log feeds the taste file. Read a month of it, find what keeps repeating, and turn those lines into rules. Mistakes become rules, and the file gets sharper without you having to invent it from memory.
+
 ## Keep it about the work
 
 The best version of this file is short. Not a manifesto, not your brand voice, not aspirations. Just the standards you actually build by. If a line isn't something you'd reject work over, cut it.
